@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env*
+!.env.example
+
+# Local logs and generated QA artifacts
+*.log
+.superpowers/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
