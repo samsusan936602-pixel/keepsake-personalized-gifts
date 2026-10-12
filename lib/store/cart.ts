@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage } from 'zustand/middleware';
 
 export interface CartItem {
   productId: string;
@@ -17,7 +18,7 @@ interface CartState {
   clear: () => void;
 }
 
-export const useCart = create<CartState>((set) => ({
+export const useCart = create<CartState>()(persist((set) => ({
   items: [],
   add: (item) => set((s) => {
     const existing = s.items.find((i) => i.productId === item.productId && i.variant === item.variant);
@@ -32,7 +33,7 @@ export const useCart = create<CartState>((set) => ({
       : s.items.map((i) => i.productId === productId && i.variant === variant ? { ...i, qty } : i),
   })),
   clear: () => set({ items: [] }),
-}));
+}), { name: "trevonmerchants-cart", storage: createJSONStorage(() => localStorage), partialize: (state) => ({ items: state.items }), skipHydration: true }));
 
 export function cartCount(items: CartItem[]) { return items.reduce((n, i) => n + i.qty, 0); }
 export function cartTotal(items: CartItem[]) { return items.reduce((n, i) => n + i.price * i.qty, 0); }

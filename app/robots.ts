@@ -1,3 +1,5 @@
+import { siteConfig } from "@/config/site";
+
 export default function robots() {
   return {
     rules: {
@@ -5,6 +7,6 @@ export default function robots() {
       allow: '/',
       disallow: ['/api/', '/cart', '/checkout'],
     },
-    sitemap: 'https://keepsake.shop/sitemap.xml',
+    sitemap: `${siteConfig.url}/sitemap.xml`,
   };
 }

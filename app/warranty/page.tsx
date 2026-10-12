@@ -12,7 +12,7 @@ export default function WarrantyPage() {
     { title: "Paid Repairs", body: "For damage not covered under warranty, we offer paid repair services. Contact us for a quote. Repair costs vary depending on the item and extent of damage." },
     { title: "Extended Warranty", body: "A 90-day extended warranty can be purchased at checkout for an additional 10% of the product price, extending total coverage to 15 months from the date of purchase." },
     { title: "Shipping for Warranty Claims", body: "The customer is responsible for shipping the item to us. We cover return shipping for approved warranty claims." },
-    { title: "Contact Us", body: `${siteConfig.legal.companyName}\n${siteConfig.address.street}\n${siteConfig.address.city}, ${siteConfig.address.state} ${siteConfig.address.zip}\nEmail: ${siteConfig.email}\nPhone: ${siteConfig.phone}\n\nSee also: Returns Policy, Refund Policy, Care Guide.` },
+    { title: "Contact Us", body: `${siteConfig.legal.companyName}\nEmail: ${siteConfig.email}\n\nSee also: Returns Policy, Refund Policy, Care Guide.` },
   ];
 
   return (

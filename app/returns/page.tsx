@@ -12,7 +12,7 @@ export default function ReturnsPage() {
     { title: "Defective or Incorrect Items", body: `If you receive a defective item or an item that does not match your personalization request, contact us within 48 hours of delivery with a photo. We will remake the item at no cost or issue a full refund.` },
     { title: "Damaged Items", body: "If your item arrives damaged, contact us within 48 hours with photos of the damage and packaging. Keep all original packaging for carrier inspection. We will send a replacement or issue a refund." },
     { title: "Refund Processing", body: "Once we receive your return, we will inspect it and process your refund within 5 business days. Refunds are issued to the original payment method. See our Refund Policy for details." },
-    { title: "Contact Us", body: `${siteConfig.legal.companyName}\n${siteConfig.address.street}\n${siteConfig.address.city}, ${siteConfig.address.state} ${siteConfig.address.zip}\nEmail: ${siteConfig.email}\nPhone: ${siteConfig.phone}\n\nSee also: Refund Policy, Shipping Policy, Warranty Policy.` },
+    { title: "Contact Us", body: `${siteConfig.legal.companyName}\nEmail: ${siteConfig.email}\n\nSee also: Refund Policy, Shipping Policy, Warranty Policy.` },
   ];
 
   return (

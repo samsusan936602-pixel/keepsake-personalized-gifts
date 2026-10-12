@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "ssl",
+    "value": "strict",
+    "modified_on": "2026-09-14T09:28:37.399088Z",
+    "certificate_status": "active",
+    "validation_errors": [],
+    "editable": true
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

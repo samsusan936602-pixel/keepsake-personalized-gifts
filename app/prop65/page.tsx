@@ -10,7 +10,7 @@ export default function Prop65Page() {
     { title: "Leather Products", body: "Leather goods may contain trace amounts of chromium from the tanning process. California residents should be aware of this exposure under Prop 65." },
     { title: "Safe Handling", body: "Wash hands after handling jewelry or leather products. Do not allow children to chew on or mouth jewelry, keychains, or accessories. Use ceramic and glass products for their intended purpose." },
     { title: "More Information", body: "For more information about Proposition 65, visit the California Office of Environmental Health Hazard Assessment (OEHHA) at www.p65warnings.ca.gov." },
-    { title: "Contact Us", body: `${siteConfig.legal.companyName}\n${siteConfig.address.street}\n${siteConfig.address.city}, ${siteConfig.address.state} ${siteConfig.address.zip}\nEmail: ${siteConfig.email}\nPhone: ${siteConfig.phone}` },
+    { title: "Contact Us", body: `${siteConfig.legal.companyName}\nEmail: ${siteConfig.email}` },
   ];
 
   return (

@@ -13,7 +13,7 @@ export default function ShippingPage() {
     { title: "Delivery Delays", body: "We are not responsible for delivery delays caused by carriers, weather, natural disasters, holidays, or other events beyond our control. If your package is significantly delayed, contact us and we will work with the carrier to locate it." },
     { title: "Lost or Stolen Packages", body: "If your package is marked as delivered but you have not received it, check with neighbors and building management first. If the package is still missing, contact us within 5 business days. We will file a claim with the carrier and work to resolve the issue." },
     { title: "Damaged Packages", body: "If your package arrives damaged, contact us within 48 hours with photos of the damage. We will arrange a replacement or refund. Keep all packaging materials for the carrier's inspection." },
-    { title: "Contact Us", body: `${siteConfig.legal.companyName}\n${siteConfig.address.street}\n${siteConfig.address.city}, ${siteConfig.address.state} ${siteConfig.address.zip}\nEmail: ${siteConfig.email}\nPhone: ${siteConfig.phone}\n\nSee also: Returns Policy, Refund Policy, Terms of Service.` },
+    { title: "Contact Us", body: `${siteConfig.legal.companyName}\nEmail: ${siteConfig.email}\n\nSee also: Returns Policy, Refund Policy, Terms of Service.` },
   ];
 
   return (

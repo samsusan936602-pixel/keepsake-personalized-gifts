@@ -2,11 +2,10 @@
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X, ShoppingBag, Search, User } from "lucide-react";
+import { Menu, X, ShoppingBag, Search } from "lucide-react";
 import { useCart, cartCount } from "@/lib/store/cart";
 import { useUI } from "@/lib/store/ui";
-import { useAuth } from "@/lib/store/auth";
-import { navLinks } from "@/config/site";
+import { navLinks, siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -18,7 +17,8 @@ export function Header() {
   const items = useCart((s) => s.items);
   const count = cartCount(items);
   const setCart = useUI((s) => s.setCart);
-  const { isAuthenticated, hydrate } = useAuth();
+
+  useEffect(() => { void useCart.persist.rehydrate(); }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -26,7 +26,7 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => { hydrate(); }, [hydrate]);
+
 
   useEffect(() => {
     if (searchOpen && searchInputRef.current) {
@@ -53,7 +53,7 @@ export function Header() {
               <button className="lg:hidden text-[var(--text)]" onClick={() => setMobileOpen(!mobileOpen)}>
                 {mobileOpen ? <X size={24} /> : <Menu size={24} />}
               </button>
-              <Link href="/" className="font-display text-2xl lg:text-3xl font-bold tracking-tight text-[var(--text)] hover:text-[var(--accent)] transition-colors">Keepsake</Link>
+              <Link href="/" className="font-display text-lg sm:text-2xl lg:text-3xl font-bold tracking-tight text-[var(--text)] hover:text-[var(--accent)] transition-colors">{siteConfig.name}</Link>
             </div>
             <nav className="hidden lg:flex items-center gap-8">
               {navLinks.map((link) => (
@@ -64,9 +64,6 @@ export function Header() {
               <button onClick={() => setSearchOpen(!searchOpen)} className="text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors" aria-label="Search">
                 <Search size={20} />
               </button>
-              <Link href={isAuthenticated ? "/account" : "/login"} className="text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors" aria-label="Account">
-                <User size={20} />
-              </Link>
               <button onClick={() => setCart(true)} className="relative text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors" aria-label="Cart">
                 <ShoppingBag size={20} />
                 {count > 0 && <span className="absolute -top-2 -right-2 bg-[var(--accent)] text-white text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">{count}</span>}
@@ -94,7 +91,6 @@ export function Header() {
               <nav className="flex flex-col p-4 gap-2">
                 {navLinks.map((link) => (<Link key={link.href} href={link.href} onClick={() => setMobileOpen(false)} className="py-3 px-4 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-[var(--bg-secondary)] transition-all">{link.label}</Link>))}
                 <Link href="/search" onClick={() => setMobileOpen(false)} className="py-3 px-4 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-[var(--bg-secondary)] transition-all flex items-center gap-2"><Search size={16} /> Search</Link>
-                <Link href={isAuthenticated ? "/account" : "/login"} onClick={() => setMobileOpen(false)} className="py-3 px-4 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-[var(--bg-secondary)] transition-all flex items-center gap-2"><User size={16} /> {isAuthenticated ? "Account" : "Sign In"}</Link>
               </nav>
             </motion.div>
           )}

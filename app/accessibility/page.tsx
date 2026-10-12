@@ -9,7 +9,7 @@ export default function AccessibilityPage() {
     { title: "Assistive Technology", body: "We aim to support common screen readers (NVDA, VoiceOver) and keyboard-only navigation. If you encounter issues with assistive technology, please let us know." },
     { title: "Feedback", body: `If you encounter an accessibility barrier, contact us at ${siteConfig.email}. We will work to resolve the issue as quickly as possible.` },
     { title: "Third-Party Content", body: "Some content on our site is provided by third parties (e.g., product reviews, payment forms). We cannot guarantee the accessibility of third-party content but encourage our partners to meet WCAG standards." },
-    { title: "Contact Us", body: `${siteConfig.legal.companyName}\n${siteConfig.address.street}\n${siteConfig.address.city}, ${siteConfig.address.state} ${siteConfig.address.zip}\nEmail: ${siteConfig.email}\nPhone: ${siteConfig.phone}` },
+    { title: "Contact Us", body: `${siteConfig.legal.companyName}\nEmail: ${siteConfig.email}` },
   ];
 
   return (

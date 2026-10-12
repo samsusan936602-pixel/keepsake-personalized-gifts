@@ -22,11 +22,11 @@ export default function CartPage() {
           <div className="md:col-span-2 space-y-4">
             {items.map((item) => (
               <div key={`${item.productId}-${item.variant}`} className="flex gap-4 rounded-lg p-4" style={{ border: '1px solid var(--border)', background: 'var(--surface)' }}>
-                <img src={item.image} alt={item.title} className="h-24 w-24 rounded-lg object-cover" />
-                <div className="flex-1">
+                <img src={item.image} alt={item.title} className="h-16 w-16 sm:h-24 sm:w-24 shrink-0 rounded-lg object-cover" />
+                <div className="flex-1 min-w-0">
                   <div className="font-medium text-sm text-[var(--text)]">{item.title}</div>
                   <div className="text-xs text-[var(--text-muted)] mt-1">{item.variant}</div>
-                  <div className="mt-3 flex items-center justify-between">
+                  <div className="mt-3 flex flex-wrap gap-2 items-center justify-between">
                     <div className="flex items-center gap-2">
                       <button onClick={() => updateQty(item.productId, item.variant, item.qty - 1)} className="h-7 w-7 rounded-md border text-sm flex items-center justify-center text-[var(--text)]" style={{ borderColor: 'var(--border)' }}>-</button>
                       <span className="text-sm w-5 text-center text-[var(--text)]">{item.qty}</span>

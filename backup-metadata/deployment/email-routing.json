@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "12fa0fc3f2e91f43a8e764a6ca77af47",
+    "tag": "12fa0fc3f2e91f43a8e764a6ca77af47",
+    "name": "trevonmerchants.com",
+    "enabled": true,
+    "created": "2026-09-14T09:01:09.67594Z",
+    "modified": "2026-09-14T09:06:14.299083Z",
+    "skip_wizard": false,
+    "support_subaddress": false,
+    "synced": true,
+    "admin_locked": false,
+    "status": "ready"
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

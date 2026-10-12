@@ -1,13 +1,11 @@
 export const siteConfig = {
-  name: "Keepsake",
+  name: "TREVON MERCHANTS",
   tagline: "Personalized Gifts & Custom Items",
   description: "Thoughtfully personalized gifts for every milestone. Custom jewelry, engraved keepsakes, monogrammed accessories, and photo gifts made to last.",
-  url: "https://keepsake.shop",
-  email: "support@keepsake.shop",
-  phone: "+1-800-555-0217",
-  address: { street: "500 Madison Ave, Suite 12", city: "New York", state: "NY", zip: "10022", country: "United States" },
+  url: "https://trevonmerchants.com",
+  email: "support@trevonmerchants.com",
   shipping: { freeThreshold: 75, standardRate: 7.95, expeditedRate: 19.95, overnightRate: 34.95 },
-  legal: { companyName: "Keepsake Co.", state: "New York", governingLaw: "State of New York, United States of America" },
+  legal: { companyName: "TREVON MERCHANTS LLC" },
   returnsWindowDays: 7,
 };
 

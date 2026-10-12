@@ -1,8 +1,8 @@
 import { products } from '@/lib/data/products';
-import { categories } from '@/config/site';
+import { categories, siteConfig } from '@/config/site';
 
 export default function sitemap() {
-  const baseUrl = 'https://keepsake.shop';
+  const baseUrl = siteConfig.url;
   const staticPages = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 1 },
     { url: `${baseUrl}/shop`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9 },

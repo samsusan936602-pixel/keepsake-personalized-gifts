@@ -18,7 +18,7 @@ export function CookieBanner() {
           className="fixed bottom-0 left-0 right-0 z-[80] glass border-t border-[var(--border)] p-4">
           <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-xs text-[var(--text-secondary)] flex-1">
-              We use necessary cookies to keep your cart and browsing session working. No tracking or analytics cookies are used at this time.{" "}
+              We use local browser storage to remember your cart and this preference. No tracking or analytics integration is enabled.{" "}
               <Link href="/privacy" className="text-[var(--accent)] link-underline">Privacy Policy</Link>
             </p>
             <div className="flex gap-3 flex-shrink-0">

@@ -16,7 +16,7 @@ interface AuthState {
   hydrate: () => void;
 }
 
-const STORAGE_KEY = 'keepsake-auth';
+const STORAGE_KEY = 'trevonmerchants-auth';
 
 export const useAuth = create<AuthState>((set) => ({
   user: null,

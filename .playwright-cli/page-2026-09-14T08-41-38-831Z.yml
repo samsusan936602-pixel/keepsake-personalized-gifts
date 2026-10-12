@@ -1,0 +1,227 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]: FREE SHIPPING on personalized orders over $75
+  - banner [ref=f1e3]:
+    - generic [ref=f1e5]:
+      - link "TREVON MERCHANTS" [ref=f1e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f1e8]:
+        - link "Gift Finder" [ref=f1e9] [cursor=pointer]:
+          - /url: /#gift-finder
+        - link "Shop All" [ref=f1e10] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=f1e11] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=f1e12]:
+        - button "Search" [ref=f1e13]
+        - link "Account" [ref=f1e17] [cursor=pointer]:
+          - /url: /login
+        - button "Cart" [ref=f1e21]
+  - main [ref=f1e25]:
+    - main [ref=f1e26]:
+      - generic [ref=f1e27]:
+        - complementary [aria-hidden] [ref=f1e28]:
+          - generic [ref=f1e29]: "01"
+          - generic [ref=f1e30]: "02"
+          - generic [ref=f1e31]: "03"
+          - generic [ref=f1e32]: "04"
+          - generic [ref=f1e33]: "05"
+          - generic [ref=f1e34]: The TREVON MERCHANTS Gift Guide
+        - generic [ref=f1e35]:
+          - generic [ref=f1e36]:
+            - paragraph [ref=f1e37]: Personalized gifts, made meaningful
+            - heading [level=1] [ref=f1e38]:
+              - text: What do you want them to
+              - emphasis [ref=f1e39]: feel?
+          - generic [ref=f1e40]:
+            - link "For her" [ref=f1e42] [cursor=pointer]:
+              - /url: /shop?cat=custom-jewelry
+            - link "For him" [ref=f1e48] [cursor=pointer]:
+              - /url: /shop?cat=accessories
+            - link "For home" [ref=f1e54] [cursor=pointer]:
+              - /url: /shop?cat=home-decor
+            - link "For the story" [ref=f1e60] [cursor=pointer]:
+              - /url: /shop?cat=photo-gifts
+          - generic [ref=f1e65]:
+            - link "Build a gift around a moment" [ref=f1e66] [cursor=pointer]:
+              - /url: /shop
+            - paragraph [ref=f1e69]: Personalized after you choose. Shipping within the United States.
+      - generic [ref=f1e72]:
+        - paragraph [ref=f1e73]: A different way to browse
+        - generic [ref=f1e74]:
+          - heading [level=2] [ref=f1e75]:
+            - text: By
+            - emphasis [ref=f1e76]: feeling
+            - text: ", not by filter."
+          - link "Explore every gift" [ref=f1e77] [cursor=pointer]:
+            - /url: /shop
+      - generic [ref=f1e81]:
+        - generic [ref=f1e88]:
+          - paragraph [ref=f1e89]: Free Shipping
+          - paragraph [ref=f1e90]: On orders over $75
+        - generic [ref=f1e95]:
+          - paragraph [ref=f1e96]: Secure Checkout
+          - paragraph [ref=f1e97]: Your data protected
+        - generic [ref=f1e104]:
+          - paragraph [ref=f1e105]: 7-Day Returns
+          - paragraph [ref=f1e106]: See our return policy
+        - generic [ref=f1e112]:
+          - paragraph [ref=f1e113]: Made to Order
+          - paragraph [ref=f1e114]: Crafted in 3–5 business days
+      - generic [ref=f1e118]:
+        - generic [ref=f1e119]:
+          - paragraph [ref=f1e120]: Ready to make it theirs
+          - heading "Gifts to make your own." [level=2] [ref=f1e121]
+        - link "Shop all" [ref=f1e122] [cursor=pointer]:
+          - /url: /shop
+      - generic [ref=f1e131]:
+        - generic [ref=f1e133]:
+          - paragraph [ref=f1e134]: Thoughtful, made practical
+          - heading "A little guidance for the giving part." [level=2] [ref=f1e135]: A little guidancefor the giving part.
+        - generic [ref=f1e136]:
+          - link [ref=f1e138] [cursor=pointer]:
+            - /url: /faq
+            - paragraph [ref=f1e139]: "01"
+            - heading "Say it in a few words" [level=3] [ref=f1e140]
+            - paragraph [ref=f1e141]: A well-chosen engraving makes an everyday piece feel distinctly theirs.
+            - generic [ref=f1e142]: Read the guide
+          - link [ref=f1e146] [cursor=pointer]:
+            - /url: /faq
+            - paragraph [ref=f1e147]: "02"
+            - heading "Give a memory a place" [level=3] [ref=f1e148]
+            - paragraph [ref=f1e149]: Photo keepsakes turn a familiar moment into something tangible.
+            - generic [ref=f1e150]: Read the guide
+          - link [ref=f1e154] [cursor=pointer]:
+            - /url: /faq
+            - paragraph [ref=f1e155]: "03"
+            - heading "Make the useful personal" [level=3] [ref=f1e156]
+            - paragraph [ref=f1e157]: A monogram gives daily essentials a quieter kind of meaning.
+            - generic [ref=f1e158]: Read the guide
+      - generic [ref=f1e164]:
+        - paragraph [ref=f1e165]: Why TREVON MERCHANTS
+        - heading [level=2] [ref=f1e166]:
+          - text: Made to hold
+          - emphasis [ref=f1e167]: onto
+          - text: something.
+        - paragraph [ref=f1e168]: Personalization lets the things we use and give carry a little more of the person behind them. Explore materials, care, and the details that help a gift last.
+        - link "About TREVON MERCHANTS" [ref=f1e169] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=f1e176]:
+        - paragraph [ref=f1e179]: Occasions, ideas, and new arrivals
+        - heading "Gift better." [level=2] [ref=f1e180]
+        - paragraph [ref=f1e181]: A considered note, once in a while. No noise—just thoughtful gift ideas.
+        - generic [ref=f1e182]:
+          - textbox "Your email" [ref=f1e183]
+          - button "Subscribe" [ref=f1e184]
+        - paragraph [ref=f1e185]:
+          - text: By subscribing, you agree to our
+          - link "Privacy Policy" [ref=f1e186] [cursor=pointer]:
+            - /url: /privacy
+          - text: .
+  - contentinfo [ref=f1e187]:
+    - generic [ref=f1e188]:
+      - generic [ref=f1e190]:
+        - heading "Join the List" [level=3] [ref=f1e191]
+        - paragraph [ref=f1e192]: Be the first to know about new personalized designs, exclusive offers, and gift inspiration.
+        - generic [ref=f1e193]:
+          - textbox "Your email address" [ref=f1e194]
+          - button "Subscribe" [ref=f1e195]
+        - paragraph [ref=f1e198]:
+          - text: By subscribing, you agree to our
+          - link "Privacy Policy" [ref=f1e199] [cursor=pointer]:
+            - /url: /privacy
+          - text: . Unsubscribe at any time.
+      - generic [ref=f1e200]:
+        - generic [ref=f1e201]:
+          - link "TREVON MERCHANTS" [ref=f1e202] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e203]: Thoughtfully personalized gifts for every milestone.
+        - generic [ref=f1e204]:
+          - heading "Shop" [level=4] [ref=f1e205]
+          - list [ref=f1e206]:
+            - listitem [ref=f1e207]:
+              - link "All Products" [ref=f1e208] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f1e209]:
+              - link "Custom Jewelry" [ref=f1e210] [cursor=pointer]:
+                - /url: /shop?cat=custom-jewelry
+            - listitem [ref=f1e211]:
+              - link "Photo Gifts" [ref=f1e212] [cursor=pointer]:
+                - /url: /shop?cat=photo-gifts
+            - listitem [ref=f1e213]:
+              - link "Drinkware" [ref=f1e214] [cursor=pointer]:
+                - /url: /shop?cat=drinkware
+            - listitem [ref=f1e215]:
+              - link "Home Decor" [ref=f1e216] [cursor=pointer]:
+                - /url: /shop?cat=home-decor
+        - generic [ref=f1e217]:
+          - heading "Support" [level=4] [ref=f1e218]
+          - list [ref=f1e219]:
+            - listitem [ref=f1e220]:
+              - link "Contact Us" [ref=f1e221] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f1e222]:
+              - link "FAQ" [ref=f1e223] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=f1e224]:
+              - link "Shipping" [ref=f1e225] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f1e226]:
+              - link "Returns" [ref=f1e227] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f1e228]:
+              - link "Warranty" [ref=f1e229] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f1e230]:
+          - heading "Guides" [level=4] [ref=f1e231]
+          - list [ref=f1e232]:
+            - listitem [ref=f1e233]:
+              - link "Size Guide" [ref=f1e234] [cursor=pointer]:
+                - /url: /size-guide
+            - listitem [ref=f1e235]:
+              - link "Care Guide" [ref=f1e236] [cursor=pointer]:
+                - /url: /care-guide
+            - listitem [ref=f1e237]:
+              - link "About Us" [ref=f1e238] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=f1e239]:
+          - heading "Legal" [level=4] [ref=f1e240]
+          - list [ref=f1e241]:
+            - listitem [ref=f1e242]:
+              - link "Privacy Policy" [ref=f1e243] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e244]:
+              - link "Cookie Policy" [ref=f1e245] [cursor=pointer]:
+                - /url: /cookie-policy
+            - listitem [ref=f1e246]:
+              - link "Terms of Service" [ref=f1e247] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e248]:
+              - link "Refund Policy" [ref=f1e249] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f1e250]:
+              - link "Prop 65 Warning" [ref=f1e251] [cursor=pointer]:
+                - /url: /prop65
+            - listitem [ref=f1e252]:
+              - link "Do Not Sell My Info" [ref=f1e253] [cursor=pointer]:
+                - /url: /privacy#ccpa
+        - generic [ref=f1e254]:
+          - heading "Contact" [level=4] [ref=f1e255]
+          - list [ref=f1e256]:
+            - listitem [ref=f1e257]:
+              - generic [ref=f1e261]: 500 Madison Ave, Suite 12New York, NY 10022
+            - listitem [ref=f1e262]:
+              - generic [ref=f1e265]: +1-800-555-0217
+            - listitem [ref=f1e266]:
+              - link "support@trevonmerchants.com" [ref=f1e270] [cursor=pointer]:
+                - /url: mailto:support@trevonmerchants.com
+    - generic [ref=f1e273]:
+      - paragraph [ref=f1e274]: © 2026 TREVON MERCHANTS LLC. All rights reserved.
+      - generic [ref=f1e275]:
+        - generic "Payment methods" [ref=f1e276]:
+          - img "Visa" [ref=f1e278]
+          - img "Mastercard" [ref=f1e280]
+          - img "American Express" [ref=f1e282]
+          - img "PayPal" [ref=f1e284]
+        - generic [ref=f1e286]: ·
+        - link "Accessibility" [ref=f1e287] [cursor=pointer]:
+          - /url: /accessibility

@@ -8,21 +8,22 @@ import { useCart } from "@/lib/store/cart";
 import { useUI } from "@/lib/store/ui";
 import { useToast } from "@/components/ui/Toast";
 import { formatUSD } from "@/lib/format";
+import { getPurchasableVariant } from "@/lib/catalog/availability";
+import type { Product } from "@/lib/api/types";
 
-interface Product { id: string; title: string; description?: string; price: number; compareAtPrice?: number; images: string[]; rating?: number; reviewCount?: number; badge?: string; variants?: { title: string; price?: number; available: boolean }[]; }
+type CardProduct = Product & { compareAtPrice?: number; badge?: string };
 
-export function ProductCard({ product, index = 0 }: { product: Product; index?: number }) {
+export function ProductCard({ product, index = 0 }: { product: CardProduct; index?: number }) {
   const [hovered, setHovered] = useState(false);
   const add = useCart((s) => s.add);
   const setCart = useUI((s) => s.setCart);
   const { showToast } = useToast();
-  const availableVariant = product.variants?.find(v => v.available);
+  const purchasableVariant = getPurchasableVariant({ id: product.id, price: product.price, variants: product.variants || [] });
   const discount = product.compareAtPrice ? Math.round(((product.compareAtPrice - product.price) / product.compareAtPrice) * 100) : 0;
 
   const handleQuickAdd = (e: React.MouseEvent) => {
     e.preventDefault(); e.stopPropagation();
-    if (!availableVariant) return;
-    add({ productId: product.id, title: product.title, price: product.price, image: product.images[0] || "", qty: 1, variant: availableVariant.title || "Default" });
+    add({ productId: product.id, title: product.title, price: purchasableVariant.price, image: product.images[0] || "", qty: 1, variant: purchasableVariant.title || "Default" });
     showToast(`Added ${product.title} to cart`);
     setCart(true);
   };
@@ -33,8 +34,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
         <div className="relative aspect-square overflow-hidden bg-[var(--bg-secondary)] shrink-0">
           <img src={hovered && product.images[1] ? product.images[1] : product.images[0] || "/images/placeholder.png"} alt={product.title} className="w-full h-full object-cover transition-all duration-500 group-hover:scale-105" loading="lazy" />
           {product.badge && <span className="absolute top-3 left-3 bg-[var(--accent)] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">{product.badge === "sale" && discount ? `-${discount}%` : product.badge}</span>}
-          {!availableVariant && <span className="absolute top-3 right-3 bg-[var(--danger)] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">Sold Out</span>}
-          <div className={`absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/60 to-transparent transition-all duration-300 ${hovered && availableVariant ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}>
+          <div className={`absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/60 to-transparent transition-all duration-300 ${hovered ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}>
             <button onClick={handleQuickAdd} className="btn-primary w-full py-2.5 text-xs uppercase tracking-wider flex items-center justify-center gap-2"><ShoppingBag size={14} /> Quick Add</button>
           </div>
         </div>

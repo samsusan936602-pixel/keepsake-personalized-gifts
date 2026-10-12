@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+test('cart persists add, update and removal across rehydration', async () => {
+ const saved = new Map<string,string>();
+ const storage = {getItem:(k:string)=>saved.get(k) ?? null,setItem:(k:string,v:string)=>{saved.set(k,v)},removeItem:(k:string)=>{saved.delete(k)}};
+ Object.defineProperty(globalThis, 'localStorage', {value:storage, configurable:true});
+ const { useCart } = await import('./cart');
+ useCart.persist.setOptions({storage: {getItem:(k)=>{const v=storage.getItem(k);return v ? JSON.parse(v):null},setItem:(k,v)=>storage.setItem(k,JSON.stringify(v)),removeItem:storage.removeItem}});
+ useCart.getState().add({productId:'one',title:'One',price:5,image:'',qty:1,variant:'A'});
+ useCart.getState().updateQty('one','A',3);
+ const snapshot = saved.get("trevonmerchants-cart")!;
+ useCart.setState({items:[]});
+ saved.set("trevonmerchants-cart", snapshot);
+ await useCart.persist.rehydrate();
+ assert.equal(useCart.getState().items[0].qty,3);
+ assert.deepEqual(Object.keys(JSON.parse(saved.get('trevonmerchants-cart')!).state),['items']);
+ useCart.getState().remove('one','A');
+ await useCart.persist.rehydrate();
+ assert.equal(useCart.getState().items.length,0);
+});

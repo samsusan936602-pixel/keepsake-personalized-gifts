@@ -1,0 +1,27 @@
+[Unit]
+Description=TREVON MERCHANTS storefront
+After=network.target
+
+[Service]
+Type=simple
+User=trevonmerchants
+Group=trevonmerchants
+WorkingDirectory=/var/www/trevonmerchants/current
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3217
+Environment=NEXT_TELEMETRY_DISABLED=1
+ExecStart=/opt/trevonmerchants/node-v22.23.2-linux-x64/bin/node server.js
+Restart=on-failure
+RestartSec=5
+MemoryMax=512M
+CPUQuota=80%
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/www/trevonmerchants
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

@@ -4,11 +4,11 @@ import { siteConfig } from "@/config/site";
 export default function CookiePolicyPage() {
   const sections = [
     { title: "What Are Cookies", body: "Cookies are small text files stored on your device when you visit a website. They help maintain your session, remember preferences, and enable essential functionality." },
-    { title: "Types of Cookies We Use", body: "We use only necessary cookies: cart session cookies (to remember items in your cart), authentication cookies (for logged-in users), and cookie consent storage (to remember your consent choice)." },
-    { title: "Necessary Cookies", body: "These cookies are essential for the website to function: cart_id (maintains shopping cart), auth_token (maintains login session), cookie-consent (stores your consent preference). These cannot be disabled as the website would not function properly without them." },
+    { title: "Types of Cookies We Use", body: "This application stores your cookie preference in browser local storage. Cart contents are stored locally on your device and checkout fields remain in browser memory; account sign-in is unavailable." },
+    { title: "Necessary Cookies", body: "The cookie preference is stored locally on your device. The application does not set cart_id or auth_token cookies. Infrastructure providers may use technical cookies required to serve the site." },
     { title: "Analytics Cookies", body: "We do not currently use analytics cookies. If we add analytics in the future, we will update this policy and provide an opt-in consent mechanism before enabling them." },
     { title: "Future Tracking", body: "If we implement tracking or advertising cookies in the future, we will obtain explicit consent before setting them. You will have the option to accept or decline non-essential cookies." },
-    { title: "Managing Cookies", body: "You can manage cookies through your browser settings. Most browsers allow you to block or delete cookies. Note that blocking necessary cookies will prevent the website from functioning properly (e.g., you won't be able to add items to your cart)." },
+    { title: "Managing Cookies", body: "You can clear cookies and local storage in your browser settings. Clearing local storage resets your saved cookie preference." },
     { title: "Browser-Specific Instructions", body: "Chrome: Settings > Privacy and security > Cookies. Firefox: Preferences > Privacy & Security > Cookies. Safari: Preferences > Privacy > Cookies. Edge: Settings > Cookies and site permissions." },
     { title: "CCPA and Cookies", body: `California residents have the right to opt out of the sale of personal information. We do not sell data collected through cookies. For CCPA requests, contact ${siteConfig.email}. See also: Privacy Policy.` },
   ];

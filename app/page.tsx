@@ -7,6 +7,7 @@ import { ProductCard } from "@/components/product/ProductCard";
 import { RevealOnScroll } from "@/components/animations/RevealOnScroll";
 import { Product } from "@/lib/api/types";
 import { getGiftPaths } from "@/lib/homepage";
+import { siteConfig } from "@/config/site";
 
 const giftGuides = [
   { index: "01", title: "Say it in a few words", text: "A well-chosen engraving makes an everyday piece feel distinctly theirs." },
@@ -29,7 +30,7 @@ export default function HomePage() {
   }, []);
 
   const featuredProducts = useMemo(
-    () => products.filter((product) => product.variants.some((variant) => variant.available)).slice(0, 4),
+    () => products.slice(0, 4),
     [products],
   );
   const giftPaths = useMemo(() => getGiftPaths(products), [products]);
@@ -40,7 +41,7 @@ export default function HomePage() {
       <section id="gift-finder" className="gift-hero relative">
         <aside aria-hidden="true" className="gift-index hidden xl:flex">
           {["01", "02", "03", "04", "05"].map((number) => <span key={number}>{number}</span>)}
-          <small>The Keepsake Guide</small>
+          <small>The {siteConfig.name} Gift Guide</small>
         </aside>
         <div className="max-w-[1400px] mx-auto px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <RevealOnScroll>
@@ -74,7 +75,7 @@ export default function HomePage() {
             <p className="eyebrow">A different way to browse</p>
             <div className="mt-5 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
               <h2 className="gift-bridge">By <em>feeling</em>, not by filter.</h2>
-              <Link href="/shop" className="link-underline flex w-fit items-center gap-2 text-sm font-medium text-[var(--accent)]">Explore every keepsake <ArrowRight size={14} /></Link>
+              <Link href="/shop" className="link-underline flex w-fit items-center gap-2 text-sm font-medium text-[var(--accent)]">Explore every gift <ArrowRight size={14} /></Link>
             </div>
           </RevealOnScroll>
         </div>
@@ -100,7 +101,7 @@ export default function HomePage() {
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
           <RevealOnScroll>
             <div className="flex items-end justify-between gap-6 border-b border-[var(--border)] pb-7">
-              <div><p className="eyebrow">Ready to make it theirs</p><h2 className="mt-3 font-display text-4xl leading-none text-[var(--text)] lg:text-6xl">Keepsakes to make<br className="hidden sm:block" /> your own.</h2></div>
+              <div><p className="eyebrow">Ready to make it theirs</p><h2 className="mt-3 font-display text-4xl leading-none text-[var(--text)] lg:text-6xl">Gifts to make<br className="hidden sm:block" /> your own.</h2></div>
               <Link href="/shop" className="hidden sm:flex link-underline items-center gap-2 text-sm font-medium text-[var(--accent)]">Shop all <ArrowRight size={14} /></Link>
             </div>
           </RevealOnScroll>
@@ -133,13 +134,13 @@ export default function HomePage() {
 
       <section className="story-section bg-[var(--accent)] text-white">
         <div className="max-w-[1400px] mx-auto grid lg:grid-cols-2">
-          <div className="p-8 py-20 sm:p-14 lg:px-20 lg:py-28"><RevealOnScroll><p className="eyebrow text-[var(--accent-soft)]">Why Keepsake</p><h2 className="mt-4 font-display text-5xl leading-[.9] lg:text-7xl">Made to hold<br /><em className="font-normal text-[var(--accent-soft)]">onto</em> something.</h2><p className="mt-8 max-w-md text-sm leading-relaxed text-white/75">Personalization lets the things we use and give carry a little more of the person behind them. Explore materials, care, and the details that help a gift last.</p><Link href="/about" className="mt-10 inline-flex items-center gap-2 border-b border-white/60 pb-2 text-xs font-medium uppercase tracking-[0.15em]">About Keepsake <ArrowRight size={15} /></Link></RevealOnScroll></div>
-          <RevealOnScroll delay={0.1}><div className="relative min-h-[26rem] bg-[var(--accent-hover)]">{storyImage && <img src={storyImage} alt="A personalized Keepsake gift" className="absolute inset-0 h-full w-full object-cover mix-blend-luminosity opacity-75" />}</div></RevealOnScroll>
+          <div className="p-8 py-20 sm:p-14 lg:px-20 lg:py-28"><RevealOnScroll><p className="eyebrow text-[var(--accent-soft)]">Why {siteConfig.name}</p><h2 className="mt-4 font-display text-5xl leading-[.9] lg:text-7xl">Made to hold<br /><em className="font-normal text-[var(--accent-soft)]">onto</em> something.</h2><p className="mt-8 max-w-md text-sm leading-relaxed text-white/75">Personalization lets the things we use and give carry a little more of the person behind them. Explore materials, care, and the details that help a gift last.</p><Link href="/about" className="mt-10 inline-flex items-center gap-2 border-b border-white/60 pb-2 text-xs font-medium uppercase tracking-[0.15em]">About {siteConfig.name} <ArrowRight size={15} /></Link></RevealOnScroll></div>
+          <RevealOnScroll delay={0.1}><div className="relative min-h-[26rem] bg-[var(--accent-hover)]">{storyImage && <img src={storyImage} alt={`A personalized gift from ${siteConfig.name}`} className="absolute inset-0 h-full w-full object-cover mix-blend-luminosity opacity-75" />}</div></RevealOnScroll>
         </div>
       </section>
 
       <section className="bg-[var(--bg)] py-20 lg:py-28">
-        <div className="max-w-2xl mx-auto px-4 text-center sm:px-6"><RevealOnScroll><Sparkles size={30} strokeWidth={1.3} className="mx-auto text-[var(--accent)]" /><p className="eyebrow mt-6">Occasions, ideas, and new arrivals</p><h2 className="mt-3 font-display text-5xl leading-none text-[var(--text)] lg:text-6xl">Gift better.</h2><p className="mt-5 text-sm leading-relaxed text-[var(--text-secondary)]">A considered note, once in a while. No noise—just thoughtful gift ideas.</p><form onSubmit={(event) => event.preventDefault()} className="mx-auto mt-8 flex max-w-md flex-col gap-2 sm:flex-row"><input type="email" required placeholder="Your email" className="input-brand min-w-0 flex-1 py-3 text-sm" /><button type="submit" className="btn-primary px-6 py-3 text-xs uppercase tracking-[0.13em]">Subscribe</button></form><p className="mt-3 text-xs text-[var(--text-muted)]">By subscribing, you agree to our <Link href="/privacy" className="underline">Privacy Policy</Link>.</p></RevealOnScroll></div>
+        <div className="max-w-2xl mx-auto px-4 text-center sm:px-6"><RevealOnScroll><Sparkles size={30} strokeWidth={1.3} className="mx-auto text-[var(--accent)]" /><p className="eyebrow mt-6">A little help with gifting</p><h2 className="mt-3 font-display text-5xl leading-none text-[var(--text)] lg:text-6xl">Need help choosing?</h2><p className="mt-5 text-sm leading-relaxed text-[var(--text-secondary)]">Ask our support team about products, personalization, or finding a gift for your occasion.</p><a href={`mailto:${siteConfig.email}`} className="btn-primary mx-auto mt-8 inline-flex items-center gap-2 px-6 py-3 text-xs uppercase tracking-[0.13em]">Contact support <ArrowRight size={14} /></a><p className="mt-3 text-xs text-[var(--text-muted)]">{siteConfig.email}</p></RevealOnScroll></div>
       </section>
     </main>
   );

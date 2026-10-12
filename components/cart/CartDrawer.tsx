@@ -44,7 +44,7 @@ export function CartDrawer() {
                         <div className="flex-1 min-w-0">
                           <h3 className="text-sm text-[var(--text)] truncate">{item.title}</h3>
                           {item.variant && <p className="text-xs text-[var(--text-secondary)] mt-0.5">{item.variant}</p>}
-                          <div className="flex items-center justify-between mt-2">
+                          <div className="flex flex-wrap gap-2 items-center justify-between mt-2">
                             <div className="flex items-center gap-2">
                               <button onClick={() => updateQty(item.productId, item.variant, item.qty - 1)} className="w-7 h-7 flex items-center justify-center bg-[var(--surface-elevated)] hover:bg-[var(--bg-secondary)] rounded-md transition-colors"><Minus size={14} className="text-[var(--text-secondary)]" /></button>
                               <span className="text-sm text-[var(--text)] w-8 text-center">{item.qty}</span>
